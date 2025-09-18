@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="title">Jharkhand Tourism Marketplace</title>
+  <link rel="stylesheet" href="marketplace.css">
+</head>
+<body>
+
+<!-- Smart Floating Header -->
+<header id="main-header" class="header">
+    <div class="logo">
+        <span>JHARKHAND TOURISM</span>
+    </div>
+    <nav>
+        <a href="index.html" data-key="home">Home</a>
+        <a href="places.html" data-key="places">Places</a>
+        <a href="marketplace.html" class="active" data-key="marketplace">Marketplace</a>
+        <a href="plantrip.html" data-key="planTrip">Plan Trip</a>
+        <a href="contact.html" data-key="contact">Contact</a>
+    </nav>
+    <select id="language-switch">
+        <option value="en">English</option>
+        <option value="hi">हिंदी</option>
+    </select>
+</header>
+
+<!-- Hero Banner -->
+<section class="hero">
+    <h1 class="text-white">Support Local · Buy Authentic · Travel Green</h1>
+    <p class="text-gray-200">Discover handicrafts, eco-homestays, and cultural experiences from Jharkhand.</p>
+</section>
+
+<!-- Categories Section -->
+<section class="categories">
+    <button data-category="handicrafts" class="active">Handicrafts</button>
+    <button data-category="homestays">Homestays</button>
+    <button data-category="experiences">Experiences</button>
+    <button data-category="eco">Eco-Products</button>
+</section>
+
+<!-- Products Grid -->
+<section id="products" class="products">
+    <!-- Products will be loaded here by JavaScript -->
+</section>
+
+<!-- Eco Message Section -->
+<section class="eco-message">
+    <h2>🌍 Why Marketplace?</h2>
+    <p>Every purchase supports tribal artisans, eco-homestays, and community-led cultural experiences. By shopping here, you directly promote sustainable livelihoods and eco-tourism in Jharkhand.</p>
+</section>
+
+<!-- Carbon Footprint Tracker -->
+<section class="carbon-tracker">
+    <h2>Carbon Footprint Tracker</h2>
+    <p>Estimate your trip's carbon impact and learn how to offset it.</p>
+    <form id="carbon-form">
+        <label for="distance">Distance (in km):</label>
+        <input type="number" id="distance" name="distance" required>
+        <label for="transport">Transport Mode:</label>
+        <select id="transport" name="transport">
+            <option value="car">Car</option>
+            <option value="bus">Bus</option>
+            <option value="train">Train</option>
+            <option value="flight">Flight</option>
+        </select>
+        <button type="submit">Calculate</button>
+    </form>
+    <p id="carbon-result" class="text-center mt-4"></p>
+</section>
+
+<!-- Eco Tips Section -->
+<section class="eco-tips">
+        <h2>💡 Eco-Tips for Travelers</h2>
+        <div id="eco-tips-container" class="tip-card-container">
+            <!-- Tips will be loaded here by JavaScript -->
+        </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>© 2025 Smart Jharkhand Tourism | Promoting Eco & Cultural Tourism</p>
+</footer>
+  <!-- Floating Chatbot -->
+  <div id="chatbot-container"></div>
+  <script src="marketplace.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="translations.js"></script>
+</body>
+</html>
